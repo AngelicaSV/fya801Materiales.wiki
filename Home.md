@@ -4,6 +4,8 @@
 
 **Por:**
 María Angelica Silva Villa
+valentina areiza lopez
+juliana andrea rojas 
 
 **Docentes**
 Reinalda Castaño
