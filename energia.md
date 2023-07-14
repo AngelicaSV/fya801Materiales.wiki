@@ -2,6 +2,7 @@
             Camila Valentina Coronel
             Sheryl Dahiana Jaramillo
             María Angélica Silva
+            juliana andrea rojas
 
 ****LA ENERGÍA****
 
