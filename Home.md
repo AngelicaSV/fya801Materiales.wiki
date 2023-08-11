@@ -2,10 +2,11 @@
 
 **Proyecto Tren de Juguete con materiales reciclables**
 
-**Por:**
-María Angelica Silva Villa
-valentina areiza lopez
-juliana andrea rojas 
+**Estudiantes**
+Valentina Areiza López: Coordinadora
+Camila Valentina Coronel: Investigadora
+Sheryl Dahiana Jaramillo: Documentadora
+María Angélica Silva Villa: Jefe de Plataforma
 
 **Docentes**
 Reinalda Castaño
