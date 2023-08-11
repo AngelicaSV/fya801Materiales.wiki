@@ -12,4 +12,4 @@ María Angélica Silva Villa: Jefe de Plataforma
 Reinalda Castaño
 Juan Carlos Pérez
 
-Medellin, Colmbia 
+Medellin, Colombia 
