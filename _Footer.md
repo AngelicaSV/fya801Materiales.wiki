@@ -20,3 +20,30 @@ En 1823, el Parlamento inglés aprobó el acta que aseguraba a [George Stephenso
 Richard Trevithick
 En este formato los visitantes podrán apreciar la primera locomotora de vapor, construida por el ingeniero inglés Richard Trevithick en 1803, y de la Rocket, fabricada en 1829 por George Stephenson.
 
+### **EVOLUCION DEL TREN**
+**METRO DE MEDELLIN**
+La Empresa de Transporte Masivo del Valle de Aburrá Limitada – Metro de Medellín Ltda.- fue creada el 31 de mayo de 1979. Se constituyó con el fin de construir, administrar y operar el sistema de transporte masivo, generando desarrollo y buscando ofrecer calidad de vida a los habitantes del Valle de Aburrá.
+
+Para llevar a cabo este proyecto se asociaron en partes iguales el Municipio de Medellín y el Departamento de Antioquia, posibilitando la creación de la Empresa. En 1979 comenzó la elaboración de los estudios de factibilidad técnica y económica, los cuales fueron realizados por la firma Mott, Hay & Anderson Ltda. y cuyo contrato se extendió hasta desarrollar los pliegos de la licitación internacional.
+
+En 1980 el proyecto se sometió a consideración del Gobierno Nacional, y su Consejo Nacional de Política Económica y Social le dio su aprobación en diciembre de 1982. Ese año se autorizó a la Empresa la contratación externa del 100% de los recursos necesarios para la obra y en 1984 se contrató la construcción con firmas alemanas y españolas.
+
+El 30 de noviembre de 1995, a las 11:00 a.m., se inició la operación comercial en un primer tramo, entre las estaciones Niquía y Poblado en la Línea A; luego la red se extendió hasta Itagüí, cuatro estaciones más al Sur y al Occidente con seis estaciones en la Línea B. El 7 de agosto de 2004 entró en funcionamiento la Línea K, Metrocable del nororiente, y el 3 de marzo de 2008 inició su servicio el segundo Metrocable, Línea J, que atiende sectores del occidente de Medellín.
+
+En febrero de 2010 se puso en servicio la primera línea turística, Cable Arví, Línea L, al oriente cercano; el 22 de diciembre de 2011 el METRO inició la operación, por encargo del Municipio de Medellín, de la Línea 1 de buses articulados; el 17 de septiembre de 2012 se entregaron dos nuevas estaciones en el Sur del Valle de Aburrá, Sabaneta y La Estrella. En 2013 el METRO empezó a operar la línea 2 de buses padrones.
+
+El 31 de marzo de 2016 el tranvía de Ayacucho comenzó su operación comercial. Con sus 6 paradas y tres estaciones, este medio de transporte amigable con el medio ambiente convirtió el corredor de Ayacucho en un espacio no solo de movilidad, sino también en una zona de interés comercial, de turismo y cultura; en un espacio público apto para el disfrute de todos los ciudadanos.
+
+El 17 de diciembre de 2016 la línea H entró en operación comercial, con una longitud de 1.402 metros, 42 cabinas, 3 estaciones (Oriente, Las Torres y Villa Sierra) y la capacidad de movilizar hasta 1.800 pasajeros cada hora por sentido en el oriente de la ciudad.
+
+Actualmente, el Sistema cuenta con 76 estaciones: 27 de trenes, 11 de cables, 9 de tranvía (de ellas 6 son paradas) y 28 de buses de tránsito rápido (líneas 1 y 2, de las que 8 corresponden a paradas). Hoy, después de 24 años de funcionamiento, el área de influencia directa de la red METRO se extiende por seis municipios: Bello, Medellín, Itagüí, Envigado, Sabaneta y La Estrella y cuenta con rutas integradas a otros municipios cercanos.
+
+Hoy el METRO ha movilizado más de 2.000 millones de viajes, aplicando el principio de la Movilidad Sostenible, con energías limpias y generando un gran beneficio social reconocido internacionalmente como Cultura METRO. Todos los días cientos de miles de usuarios viajan con seguridad, rapidez, información y presentación, atributos que caracterizan el servicio METRO y generan calidad de vida.
+
+**¿EN QUÉ AÑO SE CREO?**
+El 30 de noviembre de 1995, a las 11:00 a.m., se inició la operación comercial en un primer tramo, entre las estaciones Niquía y Poblado en la Línea A; luego la red se extendió hasta Itagüí, cuatro estaciones más al Sur y al Occidente con seis estaciones en la Línea B.
+
+**¿QUIÉN CREO EL METRO?**
+El sueño de que un tren metropolitano cruzara la región de polo a polo se materializó gracias a la visión de Jorge Valencia Jaramillo, economista de la Universidad de Antioquia (se graduó en 1967),
+
+
