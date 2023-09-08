@@ -5,3 +5,6 @@ MATERIALES PARA ELAVORAR EL TREN
 -Tijeras
 -Pinceles 
 -Marcadores 
+-Bisturí´
+-pegaloca
+-Foami 
